@@ -1,0 +1,11 @@
+{
+  "name": "practice-packs",
+  "owner": { "name": "wolpino" },
+  "plugins": [
+    {
+      "name": "practice-pack",
+      "source": "./",
+      "description": "Generate interview practice packs: debug drills, build drills, or a take-home rehearsal, themed on any industry or company."
+    }
+  ]
+}

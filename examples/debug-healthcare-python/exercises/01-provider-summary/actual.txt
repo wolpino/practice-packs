@@ -1,0 +1,9 @@
+Provider Summary Report
+=======================
+Total providers: 5
+Active: 1
+Pending: 1
+Inactive: 1
+
+By specialty:
+  None: 5

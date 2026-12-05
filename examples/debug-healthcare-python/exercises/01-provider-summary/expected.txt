@@ -1,0 +1,11 @@
+Provider Summary Report
+=======================
+Total providers: 5
+Active: 3
+Pending: 1
+Inactive: 1
+
+By specialty:
+  Family Medicine: 2
+  Pediatrics: 1
+  Psychiatry: 2
