@@ -17,7 +17,7 @@ Small, runnable practice sets for coding interviews, plus an AI skill that makes
 ## Try one now (2 minutes)
 
 ```bash
-git clone <this repo> && cd practice-packs/examples/debug-healthcare-python
+git clone https://github.com/wolpino/practice-packs.git && cd practice-packs/examples/debug-healthcare-python
 ./run.sh 1
 ```
 
@@ -46,7 +46,7 @@ These came out of my own interview prep. A few things made the difference:
 ### With Claude Code
 
 ```
-/plugin marketplace add <github-user>/practice-packs
+/plugin marketplace add wolpino/practice-packs
 /plugin install practice-pack@practice-packs
 ```
 
