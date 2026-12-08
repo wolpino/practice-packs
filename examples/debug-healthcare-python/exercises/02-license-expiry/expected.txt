@@ -1,0 +1,8 @@
+Licenses expiring within 30 days of 2026-03-01
+==============================================
+2026-03-01  OR  Dr. Ana Reyes    0 days
+2026-03-02  AZ  Dr. Eli Novak    1 day
+2026-03-20  CA  Dr. Ana Reyes    19 days
+2026-03-31  TX  Dr. Cleo Park    30 days
+
+Total: 4
