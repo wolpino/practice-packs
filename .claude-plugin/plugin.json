@@ -3,5 +3,6 @@
   "version": "0.1.0",
   "description": "Generate interview practice packs: debug drills, build drills, or a take-home rehearsal, themed on any industry or company.",
   "author": { "name": "wolpino" },
+  "license": "MIT",
   "keywords": ["interview", "practice", "python", "typescript", "learning"]
 }
