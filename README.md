@@ -2,6 +2,10 @@
 
 Small, runnable practice sets for coding interviews, plus an AI skill that makes new ones themed on any industry or company.
 
+> **A note on how this was made:** I built these with Claude, starting from the practice
+> material in my own interview prep. Every example passes its automated checks, but I
+> haven't reviewed every line by hand. If something's off, please open an issue.
+
 ```
            ┌─────────────── pick a mode ───────────────┐
            │                                           │
