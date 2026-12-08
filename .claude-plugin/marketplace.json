@@ -1,6 +1,9 @@
 {
   "name": "practice-packs",
-  "owner": { "name": "wolpino" },
+  "description": "Interview practice packs: debug drills, build drills, and take-home rehearsals, plus a skill to generate your own.",
+  "owner": {
+    "name": "wolpino"
+  },
   "plugins": [
     {
       "name": "practice-pack",
